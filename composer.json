@@ -1,5 +1,5 @@
 {
-    "name": "netgen/site-generator-bundle",
+    "name": "se7enxweb/site-generator-bundle",
     "description": "This bundle generates a Netgen Site project",
     "license": "GPL-2.0-only",
     "authors": [
@@ -9,11 +9,12 @@
         }
     ],
     "require": {
-        "php": "^7.4",
-        "twig/twig": "^2.8.1",
-        "symfony/framework-bundle": "^3.4 || ^4.2",
-        "symfony/console": "^3.4 || ^4.2",
-        "symfony/process": "^3.4 || ^4.4"
+        "php": "^7.4 || ^8.0",
+        "se7enxweb/twig": "^2.16.6",
+        "se7enxweb/synergy": "~3.4.62"
+    },
+    "replace": {
+        "netgen/site-generator-bundle": "self.version"
     },
     "conflict": {
         "netgen/block-manager": "*",
@@ -26,7 +27,8 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "1.5.x-dev"
+            "dev-master": "1.5.x-dev",
+            "dev-1.5": "1.5.x-dev"
         }
     }
 }
